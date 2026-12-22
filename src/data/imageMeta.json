@@ -1,0 +1,82 @@
+{
+  "about-chef": {
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoYABAAPwlur0+rpiQiMAgBcCEJagC06YxO3P5b1nIJyrLllsgA/vDJPy74/9Ad1IpuzsGDPHiXh5qwggPHlh+1yeK1JrkHzxjfgPiQsztMP80Al4hBEUJo5tnrGsO2EiJO5oZj96bdfaXOXksiSW6KpydYZbqSWzcr9mADH0+O16AAAAA="
+  },
+  "about-kitchen": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAABQBACdASoQABgAPwlwr1ArpiQisAgBcCEJQBdgMXiWrxF6Cz3bKFsY2IQqAP73Sw5O0JqET3rlpDj7MKf8ldSlNdZIHIG70f3Yrnp9P+EoQ269sf4rGYqGhBoVDYCxU6jOoYhHpTVwAaK6XrKwj0ItipIByhJRUNkyIAAA"
+  },
+  "cta-table": {
+    "width": 1600,
+    "height": 1200,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQBACdASoYABIAPwl2tlKrpyUiqAqpcCEJZwDM0BEc5Xp2x2w+19PTDC3e7lEkAAD+6+yhY1jDF1hQqk2ltICJJLHvGOcT2U22YdBKCRyjXNXGAvWVXAkXAAAAAA=="
+  },
+  "gallery-cafe": {
+    "width": 1600,
+    "height": 2000,
+    "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoTABgAPwlssk+rpaUiMBgMAXAhCWUAxvQMZB5uOlKAQz2VhrBQwAD+6O5jP0SOIcm4WZD3rNwqBroaxE3VjR2sLh4fT/lTWcKnuTY3EQUGwz+85VSctB9S88/CNltqhJUcpXFUAYrkCtpx4lWq0QwNC0rkr3MarHWypJ2r8dU5vSe/XrK2gxO/pjoQYK5OVRAAAA=="
+  },
+  "gallery-iced-coffee": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwBACdASoQABgAPwlurk+rpiQiMAgBcCEJQBOmUABptIRkCs3o9VZZKFAA/uw59lrTctsg328cOenOTjW8RB6xZ3j3urvnqKYUIliDwYxPiQkxfCJ1ddiGlWUg4mCcwOh+AMmc/cOF0k3DsSj8MyUUj6BEAAAA"
+  },
+  "gallery-nasi-lemak": {
+    "width": 1600,
+    "height": 1600,
+    "blur": "data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAACQBQCdASoYABgAPwl4sFOrpyQiqAqpcCEJbACxHuIeY0iITvXPeiW2OFgKoKccrMgN57uU8AD0VmhqhuEvx7rjT28wkk8GTh+54Oy4Lh1L/jOdLRnOjQhLDAVSz1hcAf3gWTBX9PCCr0RE04tjRevC72Tycq6UZBhVUOUe08mhseCPmZ8dLuo2saROhhb1KagOgRpwIBG5qL/HbAXsuK1AtjyzOFYusaW5xM5hWj4RBRTzs771WWuHrA8RtmjrB7sAwPLMUYNs9GG5VztkKD1fi5ZdhjfwXTLWdzIq0rfmWrBAdW28JS5dTzFqBlCiknTnbuQlFZckjfF1kK353Cqk+zGIAAAA"
+  },
+  "gallery-nasi-padang": {
+    "width": 1600,
+    "height": 1280,
+    "blur": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAADQBQCdASoYABMAPwl8tVSrp6SjKAgBcCEJbACdMoR8n0lhji2CR7CdpMXh2S1UcgkrZLWzb84AAPaQD9gCRSGBBTdn4/NYN7R8DspqIXmcoaAVSzXdakid+fEWCDqqQG6opMuGh1Xt9suS1IywQeKzNNmXIY7CALsT5iAZexdkxkDEtmTi0EAsJmm2vqcTZy2oLjbOA4NDdGYaeIOHn8ooWdgkfTONi62SZGfVkBTKpV5ril0Gc8e5/O7nQPfeJBcVWReytJHtHMIXonblN3lGhQRqPgVIz4+5IESY4AA="
+  },
+  "gallery-restaurant": {
+    "width": 1600,
+    "height": 2133,
+    "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAAAwBQCdASoSABgAPwl4sFOrpyQiqAqpcCEJQBYj7Np+lQEFYCgNLLjms5kOhejKyVrHQADw1Ibu3QNVBOnGaWXOjjTIFXnq4bfhKsy/25Ffnh5eX+/FAq7qKrOZtH6hpeY8olxFMadPoeMyZUh51PBtuq8Ws6KIj3CLiVVon+pNVJ8DPn/gxX1rWn13G00RD76gzP3yZMVYeKX8r85zciGIEhB88ahTRl3AQdKyN/AhkwR1EZ5HAAAA"
+  },
+  "gallery-sambal": {
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAADwBACdASoYABAAPwlurk+rpiQiMAgBcCEJbACdMoMYLKMVQApmiHlxFM9BZf5fU6AA/rO5YYPgi9vLByjteI2MBqkXQ4ew0sWCapL3HruPf47XT6R9d3HiYVfcUPsGt9CgSmgRfgVa/dkvQd75dU362i6vM554BpN+m5K+QP3HSlW2yt2UaEyQUmOsyH+H0K2c8Np2W4zdvxZZmX/z4YOqnVxgFF2Kyx6xvAiqtgNx457wVA7hISrwAAA="
+  },
+  "gallery-satay-platter": {
+    "width": 1600,
+    "height": 1068,
+    "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAABwBACdASoYABAAPwlurk+rpiQiMAgBcCEJbACdMoMYAEZLTJ9HIWyOSnTKEAD8xgTHK2MhGUZU/s/uqZHvdZcRXoN76c2PwuFBhXcCukmcwnVjBKKxfzQLuahZD1+DUwigYswZvJ4STkItR7un1E5x7hwyZBo/h/S7RUFNXob6Yd9o/+NhjdFOvzSlEyP/6vYNwqcERRZdquir5664bZ+y+9FkC1eVfrtfBjldGBmKZ2IOViyXFsILIAA="
+  },
+  "intro-feast": {
+    "width": 1600,
+    "height": 1600,
+    "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABQBgCdASoYABgAPwl8tVSrpySjKAgBcCEJaACxHtpvQTPAUDuAnUyUJfFbYNsE4BzathwIexqD29hMAAD+0DD3u5/4mh3PsenX9BF9Zqc1uLuPliDvKN2yY6qvf2Gnkv359duw3sIJp2XjYxLT11UCh3D0Yk8BpC0uH1W1J0SZeJF1RI45rfGebKJ+2SlAB/VILaZIuPP2B4twBSc8ZAxH3QmL7uOBEyZ+ftvzEJpWc6HZC08cQmEcnxxz+d1pkp/ClbnlrEsNNfUk1XuyFNKYvu8gMZ2s0jcERa83gORjMhcxIF4lAAAA"
+  },
+  "intro-spices": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAwAwCdASoQABgAPwlwr1ArpiQisAgBcCEJZwAAer+As5MAAP7vWpDf0NEhg6xBiuxCKvfZgfS6mI7J8DWXhwAA"
+  },
+  "menu-kopi": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADwBACdASoQABgAPwlurk+rpiQiMAgBcCEJbACdMoR4PoA1gBiw3YmrKVW6O500QKAA/s384SwH0ZvdkAgjoBCihleO/OHRBkxHPtI4tHGCD54KtoK5sVpv3oAl502k+BmwzApsGmremuwWRZX+rSmaMSF3XgwDO2lMLgF13+uk22cqhtp8CrNCutK+TVnxt6e/XvF1+5xWz4CEBlCgOCIbagMIH+QQcr7aTksJaAAAAA=="
+  },
+  "menu-nasi-bakar": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoQABgAPwlur0+rpiQiMAgBcCEJZgCdABt0eV1kII9Y8OLwgADLPqsJHv2g0ZneCbSnhYlbMEbRgvWNknOOtnBbCK/Y/W5kFv0UI4MRVs9tA9NjoGd5omN+63jhsMBkArp/M46H8/6M9l3qhBSnYpxIX3RQVSfD4KqsAAAA"
+  },
+  "menu-rendang": {
+    "width": 1600,
+    "height": 2399,
+    "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAADQBACdASoQABgAPwlur0+rpiQiMAgBcCEJbACdL1Ds/xbIq2DIS5E4Fx5jM55KgADK5Jcxy2xxCYuvX8eknm3XZxQsCzh6hW6tghXQcZqEybi1JRDRaVmkaxVxEcH1pWZliW74kQs+NyBKdrt3lmVXfcmxjnkoPlYOaZJCat1qVfAwNn80T3upnb4sRgofde/A6GrGFVkGepfT1onHHJ+oue7wAA=="
+  },
+  "menu-sate": {
+    "width": 1600,
+    "height": 2400,
+    "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoQABgAPwlurk+rpiQiMAgBcCEJYgCdMoAC+dQ0Z54wrNW8Gc6AAP6r2DFcyZqY3NjjQCMY7TSthMWRhxkAKKmL2y4O1d6H+1+lpD15nYR6WmAPdBqeA2nHVh6yqaWKb1Q56T+TUQlokxLjT345y6qVe6nIvsb8DDnrCwG/GNxfXRQko1G9RjRmkNGBD2ZpGMDoYaHAAAA="
+  }
+}
